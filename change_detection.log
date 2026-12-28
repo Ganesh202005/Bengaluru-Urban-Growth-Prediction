@@ -1,0 +1,13 @@
+2026-12-08 17:59:42 | INFO     | 10_change_detection | ========================================================================
+2026-12-08 17:59:42 | INFO     | 10_change_detection | STEP 10: MULTI-TEMPORAL CHANGE DETECTION (2010-2015, 2015-2020, 2010-2020)
+2026-12-08 17:59:42 | INFO     | 10_change_detection | ========================================================================
+2026-12-08 17:59:42 | INFO     | 10_change_detection | [2010-2015] Built-up: 113.89 -> 97.62 km² (Net change: -16.28 km² | -3.26 km²/year | -3.04%/year)
+2026-12-08 17:59:42 | INFO     | 10_change_detection | [2015-2020] Built-up: 97.62 -> 162.00 km² (Net change: 64.38 km² | 12.88 km²/year | 10.66%/year)
+2026-12-08 17:59:42 | INFO     | 10_change_detection | [2010-2020] Built-up: 113.89 -> 162.00 km² (Net change: 48.11 km² | 4.81 km²/year | 3.59%/year)
+2026-12-08 17:59:42 | INFO     | 10_change_detection | Change Detection Summary:
+   Period  Years  Builtup_Start_km2  Builtup_End_km2  Net_Builtup_Change_km2  Gross_New_Builtup_km2  Annual_Expansion_km2_yr  Annual_Growth_Rate_pct  Vegetation_Start_km2  Vegetation_End_km2  Net_Vegetation_Change_km2  Veg_to_Builtup_km2  Agri_to_Builtup_km2  Barren_to_Builtup_km2  Water_to_Builtup_km2
+2010-2015      5            113.894           97.618                 -16.276                 39.096                   -3.255                  -3.037                74.385             106.788                     32.403               3.270               26.174                    0.0                 9.652
+2015-2020      5             97.618          162.000                  64.382                 89.800                   12.876                  10.662               106.788              72.937                    -33.851               6.449               53.028                    0.0                30.323
+2010-2020     10            113.894          162.000                  48.106                 89.680                    4.811                   3.586                74.385              72.937                     -1.448               6.282               61.144                    0.0                22.253
+2026-12-08 17:59:42 | INFO     | 10_change_detection | Saved change summary -> D:\Bengaluru_Urban_Expansion\13_Reports\urban_expansion_change_summary.csv
+2026-12-08 17:59:42 | INFO     | 10_change_detection | Step 10 completed successfully.

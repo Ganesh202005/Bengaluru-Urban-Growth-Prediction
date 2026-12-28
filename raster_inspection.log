@@ -1,0 +1,30 @@
+2026-12-07 22:43:08 | INFO     | 01_inspect_rasters | ========================================================================
+2026-12-07 22:43:08 | INFO     | 01_inspect_rasters | STEP 01: BENGALURU LANDSAT & SPECTRAL INDICES RASTER INSPECTION
+2026-12-07 22:43:08 | INFO     | 01_inspect_rasters | Project Root: D:\Bengaluru_Urban_Expansion
+2026-12-07 22:43:08 | INFO     | 01_inspect_rasters | ========================================================================
+2026-12-07 22:43:08 | INFO     | 01_inspect_rasters | Scanning datasets for year 2010 (Landsat 7 ETM+)...
+2026-12-07 22:43:08 | INFO     | 01_inspect_rasters |   -> multiband  | File: Bengaluru_2010_Multiband.vrt | CRS: EPSG:32643 | Shape: 1156x1311x7 | Res: 30.0m | Valid: 41.19%
+2026-12-07 22:43:08 | INFO     | 01_inspect_rasters |   -> NDVI       | File: NDVI_2010.tif | CRS: EPSG:32643 | Shape: 1156x1311x1 | Res: 30.0m | Valid: 40.73%
+2026-12-07 22:43:08 | INFO     | 01_inspect_rasters |   -> NDWI       | File: NDWI_2010.tif | CRS: EPSG:32643 | Shape: 1156x1311x1 | Res: 30.0m | Valid: 41.19%
+2026-12-07 22:43:09 | INFO     | 01_inspect_rasters |   -> NDBI       | File: NDBI_2010.tif | CRS: EPSG:32643 | Shape: 1156x1311x1 | Res: 30.0m | Valid: 41.19%
+2026-12-07 22:43:09 | INFO     | 01_inspect_rasters | Scanning datasets for year 2015 (Landsat 8 OLI/TIRS)...
+2026-12-07 22:43:09 | INFO     | 01_inspect_rasters |   -> multiband  | File: Bengaluru_2015_Multiband.vrt | CRS: EPSG:32643 | Shape: 1141x1169x6 | Res: 30.0m | Valid: 59.28%
+2026-12-07 22:43:09 | WARNING  | 01_inspect_rasters |      Alignment check vs Bengaluru_2010_Multiband.vrt: Shape mismatch: (1156, 1311) vs (1141, 1169)
+2026-12-07 22:43:09 | INFO     | 01_inspect_rasters |   -> NDVI       | File: NDVI_2015.tif | CRS: EPSG:32643 | Shape: 1141x1169x1 | Res: 30.0m | Valid: 59.28%
+2026-12-07 22:43:09 | INFO     | 01_inspect_rasters |   -> NDWI       | File: NDWI_2015.tif | CRS: EPSG:32643 | Shape: 1141x1169x1 | Res: 30.0m | Valid: 59.28%
+2026-12-07 22:43:09 | INFO     | 01_inspect_rasters |   -> NDBI       | File: NDBI_2015.tif | CRS: EPSG:32643 | Shape: 1141x1169x1 | Res: 30.0m | Valid: 59.28%
+2026-12-07 22:43:09 | INFO     | 01_inspect_rasters | Scanning datasets for year 2020 (Landsat 8 OLI/TIRS)...
+2026-12-07 22:43:09 | INFO     | 01_inspect_rasters |   -> multiband  | File: Bengaluru_2020_Multiband.vrt | CRS: EPSG:32643 | Shape: 1141x1169x6 | Res: 30.0m | Valid: 59.28%
+2026-12-07 22:43:09 | WARNING  | 01_inspect_rasters |      Alignment check vs Bengaluru_2010_Multiband.vrt: Shape mismatch: (1156, 1311) vs (1141, 1169)
+2026-12-07 22:43:09 | INFO     | 01_inspect_rasters |   -> NDVI       | File: NDVI_2020.tif | CRS: EPSG:32643 | Shape: 1141x1169x1 | Res: 30.0m | Valid: 59.28%
+2026-12-07 22:43:09 | INFO     | 01_inspect_rasters |   -> NDWI       | File: NDWI_2020.tif | CRS: EPSG:32643 | Shape: 1141x1169x1 | Res: 30.0m | Valid: 59.28%
+2026-12-07 22:43:09 | INFO     | 01_inspect_rasters |   -> NDBI       | File: NDBI_2020.tif | CRS: EPSG:32643 | Shape: 1141x1169x1 | Res: 30.0m | Valid: 59.28%
+2026-12-07 22:43:09 | INFO     | 01_inspect_rasters | Scanning datasets for year 2025 (Landsat 8/9 OLI/TIRS)...
+2026-12-07 22:43:09 | WARNING  | 01_inspect_rasters | [2025] Optional multiband raster not found yet (needed in Step 14 for 2025 validation).
+2026-12-07 22:43:09 | WARNING  | 01_inspect_rasters | [2025] Optional NDVI raster not found yet (needed in Step 14 for 2025 validation).
+2026-12-07 22:43:09 | WARNING  | 01_inspect_rasters | [2025] Optional NDWI raster not found yet (needed in Step 14 for 2025 validation).
+2026-12-07 22:43:09 | WARNING  | 01_inspect_rasters | [2025] Optional NDBI raster not found yet (needed in Step 14 for 2025 validation).
+2026-12-07 22:43:09 | INFO     | 01_inspect_rasters | ------------------------------------------------------------------------
+2026-12-07 22:43:09 | INFO     | 01_inspect_rasters | Inspection summary saved to: D:\Bengaluru_Urban_Expansion\12_VS_Code\01_Raster_Inspection\raster_inventory_summary.csv
+2026-12-07 22:43:09 | INFO     | 01_inspect_rasters | Raster manifest saved to:    D:\Bengaluru_Urban_Expansion\12_VS_Code\01_Raster_Inspection\discovered_rasters_manifest.json
+2026-12-07 22:43:09 | INFO     | 01_inspect_rasters | Step 01 completed successfully.

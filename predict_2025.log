@@ -1,0 +1,44 @@
+2026-12-09 00:00:37 | INFO     | 13_predict_2025 | ========================================================================
+2026-12-09 00:00:37 | INFO     | 13_predict_2025 | STEP 13: PREDICTING 2025 BENGALURU LULC
+2026-12-09 00:00:37 | INFO     | 13_predict_2025 | ========================================================================
+2026-12-09 00:00:37 | INFO     | 13_predict_2025 | All required input files found.
+2026-12-09 00:00:37 | INFO     | 13_predict_2025 | Common raster shape: 1141 x 1169
+2026-12-09 00:00:37 | INFO     | 13_predict_2025 | CRS: EPSG:32643
+2026-12-09 00:00:37 | INFO     | 13_predict_2025 | Resolution: 30.0 metres
+2026-12-09 00:00:37 | INFO     | 13_predict_2025 | Common valid pixels: 790635
+2026-12-09 00:00:37 | INFO     | 13_predict_2025 | Pixels excluded due to different NoData footprints: 1
+2026-12-09 00:00:38 | INFO     | 13_predict_2025 | Loaded RF urban transition model.
+2026-12-09 00:00:38 | INFO     | 13_predict_2025 | Gross built-up expansion, 2015-2020: 127626 pixels
+2026-12-09 00:00:38 | INFO     | 13_predict_2025 | Extracting 2020 spatial drivers...
+2026-12-09 00:00:39 | INFO     | 13_predict_2025 | Calculating 2025 urban expansion probabilities...
+2026-12-09 00:00:42 | INFO     | 13_predict_2025 | Urban expansion probability map calculated.
+2026-12-09 00:00:42 | INFO     | 13_predict_2025 | Estimating projected 2025 built-up demand...
+2026-12-09 00:00:42 | INFO     | 13_predict_2025 | Built-up pixels in 2015: 137832
+2026-12-09 00:00:42 | INFO     | 13_predict_2025 | Built-up pixels in 2020: 229230
+2026-12-09 00:00:42 | INFO     | 13_predict_2025 | Growth factor: 1.6631
+2026-12-09 00:00:42 | INFO     | 13_predict_2025 | Projected 2025 built-up pixels: 381235
+2026-12-09 00:00:42 | INFO     | 13_predict_2025 | Target additional built-up pixels: 152005
+2026-12-09 00:00:42 | INFO     | 13_predict_2025 | Loading 2015-2020 Markov transition matrix...
+2026-12-09 00:00:42 | INFO     | 13_predict_2025 | Loading 2015-2020 Markov transition matrix...
+2026-12-09 00:00:42 | WARNING  | 13_predict_2025 | Class 5 has no observed transitions. Assuming persistence in the same class.
+2026-12-09 00:00:42 | INFO     | 13_predict_2025 | Markov transition matrix loaded successfully. Class order: [1, 2, 3, 4, 5]
+2026-12-09 00:00:42 | INFO     | 13_predict_2025 | Markov transition matrix loaded successfully. Class order: [1, 2, 3, 4, 5]
+2026-12-09 00:00:42 | INFO     | 13_predict_2025 | Running CA-Markov simulation for 2025...
+2026-12-09 00:00:42 | INFO     | 13_predict_2025 | Saved predicted LULC raster: D:\Bengaluru_Urban_Expansion\08_Predictions\Predicted_LULC_2025.tif
+2026-12-09 00:00:42 | INFO     | 13_predict_2025 | Saved urban expansion probability raster: D:\Bengaluru_Urban_Expansion\08_Predictions\Urban_Expansion_Probability_2025.tif
+2026-12-09 00:00:42 | INFO     | 13_predict_2025 | Calculating predicted 2025 LULC statistics...
+2026-12-09 00:00:42 | INFO     | 13_predict_2025 | 2020 Built-up area: 206.307 km2
+2026-12-09 00:00:42 | INFO     | 13_predict_2025 | Predicted 2025 Built-up area: 343.111 km2
+2026-12-09 00:00:42 | INFO     | 13_predict_2025 | Predicted Built-up change: 136.804 km2
+2026-12-09 00:00:42 | INFO     | 13_predict_2025 | Predicted 2025 LULC Area Summary:
+ Class_ID        Class_Name  Pixels_2020  Pixels_2025  Area_2020_km2  Predicted_2025_km2  Predicted_Change_km2  Predicted_Share_pct
+        1          Built-up       229230       381235        206.307             343.111               136.804                48.22
+        2        Vegetation       105851        84494         95.266              76.045               -19.221                10.69
+        3             Water       115111       125181        103.600             112.663                 9.063                15.83
+        4 Agricultural land       340443       199725        306.399             179.752              -126.646                25.26
+        5       Barren land            0            0          0.000               0.000                 0.000                 0.00
+2026-12-09 00:00:42 | INFO     | 13_predict_2025 | Saved statistics: D:\Bengaluru_Urban_Expansion\08_Predictions\predicted_2025_lulc_statistics.csv
+2026-12-09 00:00:42 | INFO     | 13_predict_2025 | Saved report: D:\Bengaluru_Urban_Expansion\13_Reports\predicted_2025_lulc_statistics.csv
+2026-12-09 00:00:42 | INFO     | 13_predict_2025 | ========================================================================
+2026-12-09 00:00:42 | INFO     | 13_predict_2025 | STEP 13 COMPLETED SUCCESSFULLY.
+2026-12-09 00:00:42 | INFO     | 13_predict_2025 | ========================================================================

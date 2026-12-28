@@ -1,0 +1,12 @@
+2026-12-08 14:09:25 | INFO     | 03_extract_features | ========================================================================
+2026-12-08 14:09:25 | INFO     | 03_extract_features | STEP 03: SPECTRAL BAND & INDEX FEATURE EXTRACTION
+2026-12-08 14:09:25 | INFO     | 03_extract_features | ========================================================================
+2026-12-08 14:09:26 | INFO     | 03_extract_features | [2010] Extracted features for all 2508 valid sample pixels.
+2026-12-08 14:09:26 | INFO     | 03_extract_features | [2010] Saved feature table -> D:\Bengaluru_Urban_Expansion\06_Training_Data\extracted_features_2010.csv
+2026-12-08 14:09:27 | INFO     | 03_extract_features | [2015] Extracted features for all 2982 valid sample pixels.
+2026-12-08 14:09:27 | INFO     | 03_extract_features | [2015] Saved feature table -> D:\Bengaluru_Urban_Expansion\06_Training_Data\extracted_features_2015.csv
+2026-12-08 14:09:28 | INFO     | 03_extract_features | [2020] Extracted features for all 2957 valid sample pixels.
+2026-12-08 14:09:28 | INFO     | 03_extract_features | [2020] Saved feature table -> D:\Bengaluru_Urban_Expansion\06_Training_Data\extracted_features_2020.csv
+2026-12-08 14:09:28 | INFO     | 03_extract_features | [2025] No 2025 sample file found yet; skipping 2025 extraction.
+2026-12-08 14:09:28 | INFO     | 03_extract_features | Combined historical feature table (8447 rows) saved -> D:\Bengaluru_Urban_Expansion\06_Training_Data\historical_extracted_features_2010_2020.csv
+2026-12-08 14:09:28 | INFO     | 03_extract_features | Step 03 completed successfully.

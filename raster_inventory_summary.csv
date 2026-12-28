@@ -1,0 +1,17 @@
+year,sensor,layer_type,path,exists,crs,crs_valid,width,height,bands,res_x,res_y,res_valid,dtype,nodata,bounds,valid_pixel_pct,min_val,max_val,mean_val
+2010,Landsat 7 ETM+,multiband,D:\Bengaluru_Urban_Expansion\03_Processed_Data\2010\Bengaluru_2010_Multiband.vrt,True,EPSG:32643,True,1311.0,1156.0,7.0,30.0,30.0,True,uint16,0.0,"[765344.14, 1420043.24, 804674.14, 1454723.24]",41.19,8007.0,21035.0,9737.1125
+2010,Landsat 7 ETM+,NDVI,D:\Bengaluru_Urban_Expansion\04_Indices\NDVI\NDVI_2010.tif,True,EPSG:32643,True,1311.0,1156.0,1.0,30.0,30.0,True,float32,-3.4028234663852886e+38,"[765344.14, 1420043.24, 804674.14, 1454723.24]",40.73,-0.5748,0.8901,0.3255
+2010,Landsat 7 ETM+,NDWI,D:\Bengaluru_Urban_Expansion\04_Indices\NDWI\NDWI_2010.tif,True,EPSG:32643,True,1311.0,1156.0,1.0,30.0,30.0,True,float32,-3.4028234663852886e+38,"[765344.14, 1420043.24, 804674.14, 1454723.24]",41.19,-0.8354,0.3845,-0.4105
+2010,Landsat 7 ETM+,NDBI,D:\Bengaluru_Urban_Expansion\04_Indices\NDBI\NDBI_2010.tif,True,EPSG:32643,True,1311.0,1156.0,1.0,30.0,30.0,True,float32,-3.4028234663852886e+38,"[765344.14, 1420043.24, 804674.14, 1454723.24]",41.19,-1.5757,0.6794,0.0015
+2015,Landsat 8 OLI/TIRS,multiband,D:\Bengaluru_Urban_Expansion\03_Processed_Data\2015\Bengaluru_2015_Multiband.vrt,True,EPSG:32643,True,1169.0,1141.0,6.0,30.0,30.0,True,uint16,0.0,"[766965.0, 1420215.0, 802035.0, 1454445.0]",59.28,4703.0,22927.0,9326.1168
+2015,Landsat 8 OLI/TIRS,NDVI,D:\Bengaluru_Urban_Expansion\04_Indices\NDVI\NDVI_2015.tif,True,EPSG:32643,True,1169.0,1141.0,1.0,30.0,30.0,True,float32,-3.4028234663852886e+38,"[766965.0, 1420215.0, 802035.0, 1454445.0]",59.28,-0.5759,0.9226,0.34
+2015,Landsat 8 OLI/TIRS,NDWI,D:\Bengaluru_Urban_Expansion\04_Indices\NDWI\NDWI_2015.tif,True,EPSG:32643,True,1169.0,1141.0,1.0,30.0,30.0,True,float32,-3.4028234663852886e+38,"[766965.0, 1420215.0, 802035.0, 1454445.0]",59.28,-0.8417,0.6857,-0.4002
+2015,Landsat 8 OLI/TIRS,NDBI,D:\Bengaluru_Urban_Expansion\04_Indices\NDBI\NDBI_2015.tif,True,EPSG:32643,True,1169.0,1141.0,1.0,30.0,30.0,True,float32,-3.4028234663852886e+38,"[766965.0, 1420215.0, 802035.0, 1454445.0]",59.28,-0.9854,0.5133,-0.0295
+2020,Landsat 8 OLI/TIRS,multiband,D:\Bengaluru_Urban_Expansion\03_Processed_Data\2020\Bengaluru_2020_Multiband.vrt,True,EPSG:32643,True,1169.0,1141.0,6.0,30.0,30.0,True,uint16,0.0,"[766965.0, 1420215.0, 802035.0, 1454445.0]",59.28,1382.0,21535.0,9366.5757
+2020,Landsat 8 OLI/TIRS,NDVI,D:\Bengaluru_Urban_Expansion\04_Indices\NDVI\NDVI_2020.tif,True,EPSG:32643,True,1169.0,1141.0,1.0,30.0,30.0,True,float32,-3.4028234663852886e+38,"[766965.0, 1420215.0, 802035.0, 1454445.0]",59.28,-1.0827,0.9166,0.3011
+2020,Landsat 8 OLI/TIRS,NDWI,D:\Bengaluru_Urban_Expansion\04_Indices\NDWI\NDWI_2020.tif,True,EPSG:32643,True,1169.0,1141.0,1.0,30.0,30.0,True,float32,-3.4028234663852886e+38,"[766965.0, 1420215.0, 802035.0, 1454445.0]",59.28,-0.8434,1.0633,-0.3679
+2020,Landsat 8 OLI/TIRS,NDBI,D:\Bengaluru_Urban_Expansion\04_Indices\NDBI\NDBI_2020.tif,True,EPSG:32643,True,1169.0,1141.0,1.0,30.0,30.0,True,float32,-3.4028234663852886e+38,"[766965.0, 1420215.0, 802035.0, 1454445.0]",59.28,-1.0594,0.8818,-0.0035
+2025,Landsat 8/9 OLI/TIRS,multiband,NOT_FOUND,False,,,,,,,,,,,,,,,
+2025,Landsat 8/9 OLI/TIRS,NDVI,NOT_FOUND,False,,,,,,,,,,,,,,,
+2025,Landsat 8/9 OLI/TIRS,NDWI,NOT_FOUND,False,,,,,,,,,,,,,,,
+2025,Landsat 8/9 OLI/TIRS,NDBI,NOT_FOUND,False,,,,,,,,,,,,,,,

@@ -1,0 +1,20 @@
+2026-12-08 17:17:08 | INFO     | 05_train_random_forest | ========================================================================
+2026-12-08 17:17:08 | INFO     | 05_train_random_forest | STEP 05: TRAINING RANDOM FOREST LULC CLASSIFIER
+2026-12-08 17:17:08 | INFO     | 05_train_random_forest | ========================================================================
+2026-12-08 17:17:08 | INFO     | 05_train_random_forest | Training samples: 5,973 | Features (9): ['Blue', 'Green', 'Red', 'NIR', 'SWIR1', 'SWIR2', 'NDVI', 'NDWI', 'NDBI']
+2026-12-08 17:17:08 | INFO     | 05_train_random_forest | Hyperparameters: {'n_estimators': 300, 'max_depth': 22, 'min_samples_split': 5, 'min_samples_leaf': 2, 'max_features': 'sqrt', 'class_weight': 'balanced_subsample', 'n_jobs': -1, 'random_state': 42, 'oob_score': True}
+2026-12-08 17:17:13 | INFO     | 05_train_random_forest | Spatial 5-Fold CV Macro-F1: 1.0000 (+/- 0.0000)
+2026-12-08 17:17:14 | INFO     | 05_train_random_forest | Out-of-Bag (OOB) Accuracy: 1.0000
+2026-12-08 17:17:14 | INFO     | 05_train_random_forest | Feature Importances:
+Feature  Importance
+   NDVI    0.282508
+   NDBI    0.262219
+   NDWI    0.206515
+    NIR    0.069851
+  SWIR1    0.066361
+    Red    0.058798
+  SWIR2    0.024684
+  Green    0.019246
+   Blue    0.009818
+2026-12-08 17:17:14 | INFO     | 05_train_random_forest | Trained Random Forest model saved -> D:\Bengaluru_Urban_Expansion\07_ML_Models\rf_lulc_classifier.joblib
+2026-12-08 17:17:14 | INFO     | 05_train_random_forest | Step 05 completed successfully.
