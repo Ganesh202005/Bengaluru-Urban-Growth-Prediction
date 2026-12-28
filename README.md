@@ -1,116 +1,336 @@
-# Bengaluru Urban Expansion Prediction Using Machine Learning and Landsat Satellite Imagery
+## Urban Growth Prediction Using Machine Learning
+
+A geospatial machine learning project to analyse historical Land Use/Land Cover (LULC) changes and predict urban growth in Bengaluru, India, using Landsat satellite imagery, Random Forest classification, and geospatial analysis.
 
 ## 1. Project Overview
-This repository provides a complete, end-to-end geospatial machine learning and spatio-temporal cellular automata pipeline to map historical Land Use / Land Cover (LULC) dynamics in **Bengaluru, Karnataka, India** (`2010`, `2015`, `2020`), validate historical urban growth simulation via **2020 hindcasting**, forecast **2025** urban expansion, and perform an independent accuracy assessment against **actual 2025 satellite imagery**.
 
-### LULC Classification Schema
-| Class ID | Class Name | Description |
-| :--- | :--- | :--- |
-| **1** | Built-up | Residential, commercial, industrial, IT corridors, transportation infrastructure, impervious concrete/asphalt |
-| **2** | Vegetation | Urban tree canopy, parks (Cubbon Park, Lalbagh), scrubland, agroforestry plantations |
-| **3** | Water | Lakes/tanks (Bellandur, Varthur, Hebbal, Ulsoor, Yelahanka), reservoirs, open channels |
-| **4** | Agricultural land | Peri-urban irrigated and rainfed croplands |
-| **5** | Barren land | Exposed soil, rocky outcrops, cleared construction sites, dry fallow land |
+Urban expansion is an important indicator of urban development. This project explores how satellite remote sensing and machine learning can be used to understand historical urban growth and estimate future urban expansion.
 
----
+The project uses multi-temporal Landsat imagery to:
 
-## 2. Directory Structure (`D:\Bengaluru_Urban_Expansion`)
+- Classify Land Use/Land Cover (LULC).
+- Extract spectral indices such as NDVI, NDWI and NDBI.
+- Analyse historical land-use changes.
+- Identify urban expansion patterns.
+- Train Random Forest machine learning models.
+- Predict future urban growth.
+- Compare predicted LULC with a separately classified satellite image.
+
+**Study Area:** Bengaluru, Karnataka, India  
+**Satellite Data:** Landsat 7 ETM+ and Landsat 8/9 OLI  
+**Spatial Resolution:** 30 metres  
+**Coordinate Reference System:** EPSG:32643  
+**Programming Language:** Python
+
+## 2. Technologies Used
+
+- Python
+- QGIS
+- Rasterio
+- GeoPandas
+- NumPy
+- Pandas
+- Scikit-learn
+- Matplotlib
+- Joblib
+- Landsat Collection 2 Level-2 imagery
+
+## 3. Project Folder Structure
+
+The repository contains the scripts, trained models, selected results and documentation.
+
 ```text
-Bengaluru_Urban_Expansion/
-├── 01_Raw_Data/                  # Original Landsat scenes
-├── 02_Clipped_Data/              # Bands clipped to Bengaluru AOI (EPSG:32643, 30m)
-├── 03_Processed_Data/            # Multiband VRT / GeoTIFF stacks (2010, 2015, 2020, 2025)
-├── 04_Indices/                   # Precomputed NDVI, NDWI, NDBI rasters per year
-├── 05_LULC_Classification/       # Classified LULC GeoTIFFs & change detection rasters
-├── 06_Training_Data/             # Automated stratified samples (.gpkg/.csv) & extracted features
-├── 07_ML_Models/                 # Serialized Random Forest classifier & transition potential models
-├── 08_Predictions/               # Predicted 2025 LULC & Urban Expansion Probability GeoTIFFs
-├── 09_Validation/                # Classifier metrics, 2020 hindcast report & 2025 validation
-│   └── 2025_Predicted_vs_Actual/ # Independent 2025 classification & comparison metrics
-├── 10_Maps_and_Layouts/          # 300 DPI cartographic maps and statistical charts
-├── 11_QGIS_Project/              # Existing QGIS workspace files
-├── 12_VS_Code/                   # Complete Python codebase, config, notebook & docs
-│   ├── config.py
-│   ├── raster_utils.py
-│   ├── run_all.py
-│   ├── requirements.txt
-│   ├── README.md
-│   ├── Bengaluru_Urban_Expansion_Analysis.ipynb
-│   ├── 01_Raster_Inspection/01_inspect_rasters.py
-│   ├── 02_Training_Samples/02_generate_training_samples.py
-│   ├── 03_Data_Preparation/03_extract_features.py
-│   ├── 04_Model_Training/04_prepare_training_dataset.py
-│   ├── 04_Model_Training/05_train_random_forest.py
-│   ├── 05_LULC_Classification/07_classify_2010.py
-│   ├── 05_LULC_Classification/08_classify_2015.py
-│   ├── 05_LULC_Classification/09_classify_2020.py
-│   ├── 06_Change_Detection/10_change_detection.py
-│   ├── 06_Change_Detection/11_transition_matrix.py
-│   ├── 07_Urban_Prediction/12_urban_expansion_modelling.py
-│   ├── 07_Urban_Prediction/13_predict_2025.py
-│   ├── 08_Accuracy_Assessment/06_evaluate_classifier.py
-│   ├── 08_Accuracy_Assessment/14_classify_actual_2025.py
-│   ├── 08_Accuracy_Assessment/15_validate_2025_prediction.py
-│   ├── 09_Visualizations/16_generate_maps.py
-│   └── 09_Visualizations/17_generate_statistics.py
-├── 13_Reports/                   # Consolidated CSV/Markdown statistical reports
-└── 14_Documentation/             # Methodology.md
+Bengaluru-Urban-Growth-Prediction/
+│
+├── README.md
+├── requirements.txt
+├── .gitignore
+│
+├── scripts/
+│   ├── 01_Raster_Inspection/
+│   ├── 02_Training_Samples/
+│   ├── 03_Data_Preparation/
+│   ├── 04_Model_Training/
+│   ├── 05_LULC_Classification/
+│   ├── 06_Change_Detection/
+│   ├── 07_Urban_Prediction/
+│   └── 08_Accuracy_Assessment/
+│
+├── models/
+│   ├── rf_lulc_classifier.joblib
+│   ├── rf_urban_transition_model.joblib
+│   └── rf_model_metadata.json
+│
+├── results/
+│   ├── maps/
+│   ├── predictions/
+│   ├── validation/
+│   └── statistics/
+│
+├── figures/
+├── documentation/
+├── qgis/
+└── notebooks/
 ```
 
----
+Folder names may vary slightly depending on the scripts and outputs included in the repository.
 
-## 3. Input Data Requirements
-Place your existing QGIS-preprocessed files in `03_Processed_Data/` and `04_Indices/` with the year (`2010`, `2015`, `2020`, and `2025` for validation) in each filename:
-1. **Multiband VRT/GeoTIFF (`03_Processed_Data/`):** 6 optical bands in order `1: Blue, 2: Green, 3: Red, 4: NIR, 5: SWIR1, 6: SWIR2` (`EPSG:32643`, `30 m`).
-2. **Precomputed Spectral Indices (`04_Indices/`):** Single-band GeoTIFFs containing `ndvi`, `ndwi`, and `ndbi` plus the year in their filenames (e.g., `Bengaluru_2010_NDVI.tif`).
-3. **Optional External Reference Land-Cover (`06_Training_Data/`):** If you have reference rasters/vectors (e.g., ESA WorldCover, Copernicus CGLS-LC100, GHSL, or NRSC Bhuvan LULC), place them in `06_Training_Data/` with `reference_<year>` in the filename. Otherwise, Script 02 automatically performs multi-index pure-pixel consensus masking.
+## 4. Data Requirements
 
-*(If your filenames follow a custom convention, set `EXPLICIT_RASTER_PATHS` in `config.py`.)*
+**Important: Satellite imagery is not included in this repository.**
 
----
+Users must download their own satellite imagery before running the complete workflow.
 
-## 4. Installation Instructions (VS Code / Windows)
-Open a terminal inside `D:\Bengaluru_Urban_Expansion\12_VS_Code`:
-```powershell
-python -m venv .venv
-.\.venv\Scripts\Activate.ps1
-pip install --upgrade pip
+Recommended data source:
+
+- [USGS EarthExplorer](https://earthexplorer.usgs.gov/)
+
+### Recommended Satellite Data
+
+Download Landsat Collection 2 Level-2 Surface Reflectance imagery covering Bengaluru.
+
+| Year | Recommended Satellite |
+|---|---|
+| 2010 | Landsat 7 ETM+ |
+| 2015 | Landsat 8 OLI |
+| 2020 | Landsat 8 OLI |
+| 2025 | Landsat 8/9 OLI |
+
+Choose imagery that:
+- Covers the complete study area.
+- Has minimal cloud cover.
+- Uses Collection 2 Level-2 Surface Reflectance products.
+- Contains the required spectral bands.
+
+### Required Spectral Bands
+
+| Band | Description |
+|---|---|
+| Blue | Blue wavelength |
+| Green | Green wavelength |
+| Red | Red wavelength |
+| NIR | Near Infrared |
+| SWIR1 | Shortwave Infrared 1 |
+| SWIR2 | Shortwave Infrared 2 |
+
+For Landsat 7 and Landsat 8/9, the corresponding band numbers differ. Ensure that the scripts use the correct band mapping for each satellite.
+
+### Landsat Surface Reflectance Scaling
+
+For Landsat Collection 2 Level-2 Surface Reflectance data, apply:
+
+`Surface Reflectance = DN × 0.0000275 - 0.2`
+
+Make sure the preprocessing scripts apply the appropriate scaling and quality masking.
+
+## 5. Where to Place the Data
+
+After downloading the satellite imagery, create a data directory in the project root.
+
+Recommended structure:
+
+```text
+Bengaluru-Urban-Growth-Prediction/
+│
+├── data/
+│   ├── raw/
+│   │   ├── 2010/
+│   │   ├── 2015/
+│   │   ├── 2020/
+│   │   └── 2025/
+│   │
+│   ├── processed/
+│   │   ├── 2010/
+│   │   ├── 2015/
+│   │   ├── 2020/
+│   │   └── 2025/
+│   │
+│   └── indices/
+│       ├── NDVI/
+│       ├── NDWI/
+│       └── NDBI/
+```
+
+Place the original downloaded Landsat files in the appropriate `data/raw/` year folders.
+
+**Note:** The repository's scripts and configuration may need to be updated to point to this data structure. Follow the paths and filenames specified in the configuration file before executing the workflow.
+
+## 6. Installation
+
+### Step 1: Clone the Repository
+
+```bash
+git clone https://github.com/YOUR_USERNAME/Bengaluru-Urban-Growth-Prediction.git
+```
+
+### Step 2: Enter the Project Directory
+
+```bash
+cd Bengaluru-Urban-Growth-Prediction
+```
+
+### Step 3: Create a Virtual Environment
+
+```bash
+python -m venv venv
+```
+
+Activate it on Windows:
+
+```bash
+venv\Scripts\activate
+```
+
+### Step 4: Install Dependencies
+
+```bash
 pip install -r requirements.txt
 ```
 
----
+## 7. How to Run the Project
 
-## 5. How to Execute the Workflow
-### Option A: Run the Entire Pipeline Automatically
-```powershell
-python run_all.py
+The scripts are organised into folders according to their processing stages.
+
+Recommended execution order:
+
+| Stage | Folder | Purpose |
+|---|---|---|
+| 1 | 01_Raster_Inspection | Inspect satellite imagery and raster properties |
+| 2 | 02_Training_Samples | Generate training samples |
+| 3 | 03_Data_Preparation | Prepare and align raster datasets |
+| 4 | 04_Model_Training | Train machine learning models |
+| 5 | 05_LULC_Classification | Generate LULC classifications |
+| 6 | 06_Change_Detection | Analyse historical LULC changes |
+| 7 | 07_Urban_Prediction | Predict future urban expansion |
+| 8 | 08_Accuracy_Assessment | Compare predicted and reference classification maps |
+
+### Running Individual Scripts
+
+Navigate to the script directory:
+
+```bash
+cd scripts
 ```
-### Option B: Run Individual Scripts Sequentially
-```powershell
+
+Run the scripts using Python. For example:
+
+```bash
 python 01_Raster_Inspection/01_inspect_rasters.py
-python 02_Training_Samples/02_generate_training_samples.py
-python 03_Data_Preparation/03_extract_features.py
-python 04_Model_Training/04_prepare_training_dataset.py
-python 04_Model_Training/05_train_random_forest.py
-python 08_Accuracy_Assessment/06_evaluate_classifier.py
-python 05_LULC_Classification/07_classify_2010.py
-python 05_LULC_Classification/08_classify_2015.py
-python 05_LULC_Classification/09_classify_2020.py
-python 06_Change_Detection/10_change_detection.py
-python 06_Change_Detection/11_transition_matrix.py
-python 07_Urban_Prediction/12_urban_expansion_modelling.py
-python 07_Urban_Prediction/13_predict_2025.py
-# When actual 2025 satellite data is available:
-python 08_Accuracy_Assessment/14_classify_actual_2025.py
-python 08_Accuracy_Assessment/15_validate_2025_prediction.py
-# Final visualizations and consolidated reports:
-python 09_Visualizations/16_generate_maps.py
-python 09_Visualizations/17_generate_statistics.py
 ```
+
+**Important:** Script filenames and execution order should be checked against the actual repository. Some scripts depend on outputs generated by earlier stages.
+
+Before running:
+
+1. Download and organise the required satellite imagery.
+2. Update the data paths in the configuration file.
+3. Check that all required input rasters are available.
+4. Ensure all rasters use compatible CRS, resolution, extent and dimensions.
+5. Execute the scripts in the correct workflow order.
+
+## 8. Machine Learning Approach
+
+The project uses Random Forest-based machine learning for LULC classification and urban transition modelling.
+
+The spectral and derived features include:
+
+- Blue
+- Green
+- Red
+- Near Infrared (NIR)
+- Shortwave Infrared 1 (SWIR1)
+- Shortwave Infrared 2 (SWIR2)
+- NDVI
+- NDWI
+- NDBI
+
+### Spectral Indices
+
+**NDVI – Normalized Difference Vegetation Index**
+
+Used to identify vegetation distribution.
+
+**NDWI – Normalized Difference Water Index**
+
+Used to identify water-related features.
+
+**NDBI – Normalized Difference Built-up Index**
+
+Used to identify built-up areas.
+
+### LULC Classification
+
+The project considers five major classes:
+
+1. Built-up
+2. Vegetation
+3. Water
+4. Agricultural Land
+5. Barren Land
+
+## 9. Project Results
+
+The project generates:
+
+- Historical LULC classification maps.
+- LULC change detection maps.
+- Urban growth prediction maps.
+- Predicted-versus-classified comparison maps.
+- Confusion matrices.
+- Per-class evaluation metrics.
+- Statistical summaries of land-cover areas.
+
+### 2025 Comparison Results
+
+The current model-derived comparison produced the following results:
+
+| Metric | Result |
+|---|---:|
+| Overall Agreement | 54.60% |
+| Cohen's Kappa | 0.370 |
+| Macro F1-Score | 0.4387 |
+| Mean IoU | 0.3031 |
+| Built-up Precision | 43.86% |
+| Built-up Recall | 81.43% |
+| Built-up F1-Score | 57.01% |
+
+**Important interpretation:** These results measure agreement between the predicted 2025 map and a separately classified 2025 satellite image. The comparison image was classified using the same trained Random Forest model. Therefore, these metrics should not be interpreted as independent ground-truth validation or as a definitive measure of real-world forecasting accuracy.
+
+Independent validation would require reliable reference data, such as manually interpreted samples or independently verified land-cover information.
+
+## 10. Limitations
+
+- Classification quality depends on satellite image quality and training samples.
+- Cloud contamination and missing pixels can affect results.
+- Different Landsat sensors may introduce spectral differences.
+- Spatial alignment is essential for reliable change detection.
+- Model-derived reference classifications can introduce evaluation bias.
+- Urban growth predictions are estimates based on historical patterns and model assumptions.
+
+## 11. Future Improvements
+
+Potential improvements include:
+
+- Incorporating road-network accessibility.
+- Adding population density and demographic information.
+- Including terrain and slope variables.
+- Testing additional machine learning algorithms.
+- Using independently verified training and validation samples.
+- Comparing predictions across multiple future time periods.
+- Developing interactive visualisation through QGIS or a web GIS platform.
+
+## 12. Contributions
+
+Contributions, suggestions and improvements are welcome.
+
+You can fork this repository, experiment with different machine learning algorithms, use other study areas, or improve the geospatial processing workflow.
+
+## 13. Author
+
+**Project:** Bengaluru Urban Growth Prediction Using Machine Learning
+
+**Field:** Geoinformatics | Remote Sensing | GIS | Machine Learning
 
 ---
 
-## 6. Machine Learning & Evaluation Methodology
-- **LULC Classifier:** Multi-temporal Random Forest (`300` trees, `max_depth=22`, `balanced_subsample` class weighting) trained on 9 predictors (`Blue, Green, Red, NIR, SWIR1, SWIR2, NDVI, NDWI, NDBI`) using **1.5 km spatial-block cross-validation** to eliminate spatial autocorrelation leakage.
-- **Urban Expansion Model:** Hybrid **Random Forest Transition Potential + Cellular Automata + Markov Chain (RF-CA-Markov)** model incorporating Euclidean distance to existing urban cores and water bodies, multi-scale focal neighborhood urban densities (`3x3`, `7x7`, `15x15`), surrounding vegetation/agricultural shares, spectral indices, and prior 5-year urban expansion momentum.
-- **Evaluation Metrics:** Overall Accuracy (OA), Cohen's $\kappa$, per-class & macro Precision, Recall, F1-score, Intersection-over-Union (IoU), Commission & Omission Errors, Pontius Figure of Merit (FoM), and Built-up Area Difference (km² and %).
+If you find this project useful, consider giving the repository a ⭐ on GitHub.
