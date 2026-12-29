@@ -1,0 +1,23 @@
+{
+  "feature_names": [
+    "Blue",
+    "Green",
+    "Red",
+    "NIR",
+    "SWIR1",
+    "SWIR2",
+    "NDVI",
+    "NDWI",
+    "NDBI"
+  ],
+  "class_map": {
+    "1": "Built-up",
+    "2": "Vegetation",
+    "3": "Water",
+    "4": "Agricultural land",
+    "5": "Barren land"
+  },
+  "oob_score": 1.0,
+  "spatial_cv_f1_mean": 1.0,
+  "n_train_samples": 5973
+}

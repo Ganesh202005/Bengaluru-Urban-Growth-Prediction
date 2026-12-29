@@ -1,0 +1,6 @@
+Class_ID,Class_Name,Support,Precision,Recall,F1_Score,IoU,Commission_Error,Omission_Error
+1,Built-up,546,1.0,1.0,1.0,1.0,0.0,0.0
+2,Vegetation,535,1.0,1.0,1.0,1.0,0.0,0.0
+3,Water,286,1.0,1.0,1.0,1.0,0.0,0.0
+4,Agricultural land,549,1.0,1.0,1.0,1.0,0.0,0.0
+5,Barren land,558,1.0,1.0,1.0,1.0,0.0,0.0

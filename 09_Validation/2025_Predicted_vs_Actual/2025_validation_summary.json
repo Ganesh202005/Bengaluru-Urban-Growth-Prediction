@@ -1,0 +1,75 @@
+{
+  "Overall_Accuracy": 0.546,
+  "Cohens_Kappa": 0.37,
+  "Macro_Precision": 0.4632,
+  "Macro_Recall": 0.4563,
+  "Macro_F1": 0.4387,
+  "Mean_IoU": 0.3031,
+  "Builtup_Precision": 0.4386,
+  "Builtup_Recall": 0.8143,
+  "Builtup_F1": 0.5701,
+  "Builtup_IoU": 0.3987,
+  "Builtup_Commission_Error": 0.5614,
+  "Builtup_Omission_Error": 0.1857,
+  "Actual_2025_Builtup_km2": 184.797,
+  "Predicted_2025_Builtup_km2": 343.108,
+  "Builtup_Area_Difference_km2": 158.311,
+  "Builtup_Area_Difference_pct": 85.67,
+  "per_class": [
+    {
+      "Class_ID": 1,
+      "Class_Name": "Built-up",
+      "Support": 205330,
+      "Precision": 0.4386,
+      "Recall": 0.8143,
+      "F1_Score": 0.5701,
+      "IoU": 0.3987,
+      "Commission_Error": 0.5614,
+      "Omission_Error": 0.1857
+    },
+    {
+      "Class_ID": 2,
+      "Class_Name": "Vegetation",
+      "Support": 92346,
+      "Precision": 0.6283,
+      "Recall": 0.5749,
+      "F1_Score": 0.6004,
+      "IoU": 0.429,
+      "Commission_Error": 0.3717,
+      "Omission_Error": 0.4251
+    },
+    {
+      "Class_ID": 3,
+      "Class_Name": "Water",
+      "Support": 132117,
+      "Precision": 0.5106,
+      "Recall": 0.4838,
+      "F1_Score": 0.4969,
+      "IoU": 0.3306,
+      "Commission_Error": 0.4894,
+      "Omission_Error": 0.5162
+    },
+    {
+      "Class_ID": 4,
+      "Class_Name": "Agricultural land",
+      "Support": 360831,
+      "Precision": 0.7385,
+      "Recall": 0.4088,
+      "F1_Score": 0.5262,
+      "IoU": 0.3571,
+      "Commission_Error": 0.2615,
+      "Omission_Error": 0.5912
+    },
+    {
+      "Class_ID": 5,
+      "Class_Name": "Barren land",
+      "Support": 0,
+      "Precision": 0.0,
+      "Recall": 0.0,
+      "F1_Score": 0.0,
+      "IoU": 0.0,
+      "Commission_Error": 1.0,
+      "Omission_Error": 1.0
+    }
+  ]
+}

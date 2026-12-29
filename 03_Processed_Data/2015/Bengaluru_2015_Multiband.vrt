@@ -1,0 +1,118 @@
+<VRTDataset rasterXSize="1169" rasterYSize="1141">
+  <SRS dataAxisToSRSAxisMapping="1,2">PROJCS["WGS 84 / UTM zone 43N",GEOGCS["WGS 84",DATUM["WGS_1984",SPHEROID["WGS 84",6378137,298.257223563,AUTHORITY["EPSG","7030"]],AUTHORITY["EPSG","6326"]],PRIMEM["Greenwich",0,AUTHORITY["EPSG","8901"]],UNIT["degree",0.0174532925199433,AUTHORITY["EPSG","9122"]],AUTHORITY["EPSG","4326"]],PROJECTION["Transverse_Mercator"],PARAMETER["latitude_of_origin",0],PARAMETER["central_meridian",75],PARAMETER["scale_factor",0.9996],PARAMETER["false_easting",500000],PARAMETER["false_northing",0],UNIT["metre",1,AUTHORITY["EPSG","9001"]],AXIS["Easting",EAST],AXIS["Northing",NORTH],AUTHORITY["EPSG","32643"]]</SRS>
+  <GeoTransform>  7.6696500000000000e+05,  3.0000000000000000e+01,  0.0000000000000000e+00,  1.4544450000000000e+06,  0.0000000000000000e+00, -3.0000000000000000e+01</GeoTransform>
+  <VRTRasterBand dataType="UInt16" band="1">
+    <Metadata>
+      <MDI key="STATISTICS_APPROXIMATE">YES</MDI>
+      <MDI key="STATISTICS_VALID_PERCENT">58.17</MDI>
+      <MDI key="STATISTICS_MINIMUM">7641</MDI>
+      <MDI key="STATISTICS_MAXIMUM">10873</MDI>
+      <MDI key="STATISTICS_MEAN">9326.0729684909</MDI>
+      <MDI key="STATISTICS_STDDEV">407.66949427955</MDI>
+    </Metadata>
+    <NoDataValue>0</NoDataValue>
+    <ComplexSource resampling="nearest">
+      <SourceFilename relativeToVRT="0">D:/Bengaluru_Urban_Expansion/02_Clipped_Data/2015/Bengaluru_2015_B2_UTM43N.tif.vrt</SourceFilename>
+      <SourceBand>1</SourceBand>
+      <SourceProperties RasterXSize="1169" RasterYSize="1141" DataType="UInt16" BlockXSize="512" BlockYSize="128" />
+      <SrcRect xOff="0" yOff="0" xSize="1169" ySize="1141" />
+      <DstRect xOff="0" yOff="0" xSize="1169" ySize="1141" />
+      <NODATA>0</NODATA>
+    </ComplexSource>
+  </VRTRasterBand>
+  <VRTRasterBand dataType="UInt16" band="2">
+    <Metadata>
+      <MDI key="STATISTICS_APPROXIMATE">YES</MDI>
+      <MDI key="STATISTICS_VALID_PERCENT">58.17</MDI>
+      <MDI key="STATISTICS_MINIMUM">8238</MDI>
+      <MDI key="STATISTICS_MAXIMUM">12790</MDI>
+      <MDI key="STATISTICS_MEAN">10607.354228856</MDI>
+      <MDI key="STATISTICS_STDDEV">578.63836384564</MDI>
+    </Metadata>
+    <NoDataValue>0</NoDataValue>
+    <ComplexSource resampling="nearest">
+      <SourceFilename relativeToVRT="0">D:/Bengaluru_Urban_Expansion/02_Clipped_Data/2015/Bengaluru_2015_B3_UTM43N.tif.vrt</SourceFilename>
+      <SourceBand>1</SourceBand>
+      <SourceProperties RasterXSize="1169" RasterYSize="1141" DataType="UInt16" BlockXSize="512" BlockYSize="128" />
+      <SrcRect xOff="0" yOff="0" xSize="1169" ySize="1141" />
+      <DstRect xOff="0" yOff="0" xSize="1169" ySize="1141" />
+      <NODATA>0</NODATA>
+    </ComplexSource>
+  </VRTRasterBand>
+  <VRTRasterBand dataType="UInt16" band="3">
+    <Metadata>
+      <MDI key="STATISTICS_APPROXIMATE">YES</MDI>
+      <MDI key="STATISTICS_VALID_PERCENT">58.17</MDI>
+      <MDI key="STATISTICS_MINIMUM">7946</MDI>
+      <MDI key="STATISTICS_MAXIMUM">14733</MDI>
+      <MDI key="STATISTICS_MEAN">11193.144278607</MDI>
+      <MDI key="STATISTICS_STDDEV">804.61326747407</MDI>
+    </Metadata>
+    <NoDataValue>0</NoDataValue>
+    <ComplexSource resampling="nearest">
+      <SourceFilename relativeToVRT="0">D:/Bengaluru_Urban_Expansion/02_Clipped_Data/2015/Bengaluru_2015_B4_UTM43N.tif.vrt</SourceFilename>
+      <SourceBand>1</SourceBand>
+      <SourceProperties RasterXSize="1169" RasterYSize="1141" DataType="UInt16" BlockXSize="512" BlockYSize="128" />
+      <SrcRect xOff="0" yOff="0" xSize="1169" ySize="1141" />
+      <DstRect xOff="0" yOff="0" xSize="1169" ySize="1141" />
+      <NODATA>0</NODATA>
+    </ComplexSource>
+  </VRTRasterBand>
+  <VRTRasterBand dataType="UInt16" band="4">
+    <Metadata>
+      <MDI key="STATISTICS_APPROXIMATE">YES</MDI>
+      <MDI key="STATISTICS_VALID_PERCENT">58.17</MDI>
+      <MDI key="STATISTICS_MINIMUM">8308</MDI>
+      <MDI key="STATISTICS_MAXIMUM">20608</MDI>
+      <MDI key="STATISTICS_MEAN">15097.527363184</MDI>
+      <MDI key="STATISTICS_STDDEV">1063.247435432</MDI>
+    </Metadata>
+    <NoDataValue>0</NoDataValue>
+    <ComplexSource resampling="nearest">
+      <SourceFilename relativeToVRT="0">D:/Bengaluru_Urban_Expansion/02_Clipped_Data/2015/Bengaluru_2015_B5_UTM43N.tif.vrt</SourceFilename>
+      <SourceBand>1</SourceBand>
+      <SourceProperties RasterXSize="1169" RasterYSize="1141" DataType="UInt16" BlockXSize="512" BlockYSize="128" />
+      <SrcRect xOff="0" yOff="0" xSize="1169" ySize="1141" />
+      <DstRect xOff="0" yOff="0" xSize="1169" ySize="1141" />
+      <NODATA>0</NODATA>
+    </ComplexSource>
+  </VRTRasterBand>
+  <VRTRasterBand dataType="UInt16" band="5">
+    <Metadata>
+      <MDI key="STATISTICS_APPROXIMATE">YES</MDI>
+      <MDI key="STATISTICS_VALID_PERCENT">58.17</MDI>
+      <MDI key="STATISTICS_MINIMUM">7606</MDI>
+      <MDI key="STATISTICS_MAXIMUM">20658</MDI>
+      <MDI key="STATISTICS_MEAN">14851.060033167</MDI>
+      <MDI key="STATISTICS_STDDEV">1283.8379159403</MDI>
+    </Metadata>
+    <NoDataValue>0</NoDataValue>
+    <ComplexSource resampling="nearest">
+      <SourceFilename relativeToVRT="0">D:/Bengaluru_Urban_Expansion/02_Clipped_Data/2015/Bengaluru_2015_B6_UTM43N.tif.vrt</SourceFilename>
+      <SourceBand>1</SourceBand>
+      <SourceProperties RasterXSize="1169" RasterYSize="1141" DataType="UInt16" BlockXSize="512" BlockYSize="128" />
+      <SrcRect xOff="0" yOff="0" xSize="1169" ySize="1141" />
+      <DstRect xOff="0" yOff="0" xSize="1169" ySize="1141" />
+      <NODATA>0</NODATA>
+    </ComplexSource>
+  </VRTRasterBand>
+  <VRTRasterBand dataType="UInt16" band="6">
+    <Metadata>
+      <MDI key="STATISTICS_APPROXIMATE">YES</MDI>
+      <MDI key="STATISTICS_VALID_PERCENT">58.17</MDI>
+      <MDI key="STATISTICS_MINIMUM">7482</MDI>
+      <MDI key="STATISTICS_MAXIMUM">17234</MDI>
+      <MDI key="STATISTICS_MEAN">13122.429187396</MDI>
+      <MDI key="STATISTICS_STDDEV">1088.4994214931</MDI>
+    </Metadata>
+    <NoDataValue>0</NoDataValue>
+    <ComplexSource resampling="nearest">
+      <SourceFilename relativeToVRT="0">D:/Bengaluru_Urban_Expansion/02_Clipped_Data/2015/Bengaluru_2015_B7_UTM43N.tif.vrt</SourceFilename>
+      <SourceBand>1</SourceBand>
+      <SourceProperties RasterXSize="1169" RasterYSize="1141" DataType="UInt16" BlockXSize="512" BlockYSize="128" />
+      <SrcRect xOff="0" yOff="0" xSize="1169" ySize="1141" />
+      <DstRect xOff="0" yOff="0" xSize="1169" ySize="1141" />
+      <NODATA>0</NODATA>
+    </ComplexSource>
+  </VRTRasterBand>
+</VRTDataset>

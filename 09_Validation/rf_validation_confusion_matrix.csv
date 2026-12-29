@@ -1,0 +1,6 @@
+,Pred_Built-up,Pred_Vegetation,Pred_Water,Pred_Agricultural land,Pred_Barren land
+True_Built-up,546,0,0,0,0
+True_Vegetation,0,535,0,0,0
+True_Water,0,0,286,0,0
+True_Agricultural land,0,0,0,549,0
+True_Barren land,0,0,0,0,558

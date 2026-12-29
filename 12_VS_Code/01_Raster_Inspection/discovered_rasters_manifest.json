@@ -1,0 +1,30 @@
+{
+  "2010": {
+    "multiband": "D:\\Bengaluru_Urban_Expansion\\03_Processed_Data\\2010\\Bengaluru_2010_Multiband.vrt",
+    "NDVI": "D:\\Bengaluru_Urban_Expansion\\04_Indices\\NDVI\\NDVI_2010.tif",
+    "NDWI": "D:\\Bengaluru_Urban_Expansion\\04_Indices\\NDWI\\NDWI_2010.tif",
+    "NDBI": "D:\\Bengaluru_Urban_Expansion\\04_Indices\\NDBI\\NDBI_2010.tif",
+    "reference_dataset": null
+  },
+  "2015": {
+    "multiband": "D:\\Bengaluru_Urban_Expansion\\03_Processed_Data\\2015\\Bengaluru_2015_Multiband.vrt",
+    "NDVI": "D:\\Bengaluru_Urban_Expansion\\04_Indices\\NDVI\\NDVI_2015.tif",
+    "NDWI": "D:\\Bengaluru_Urban_Expansion\\04_Indices\\NDWI\\NDWI_2015.tif",
+    "NDBI": "D:\\Bengaluru_Urban_Expansion\\04_Indices\\NDBI\\NDBI_2015.tif",
+    "reference_dataset": null
+  },
+  "2020": {
+    "multiband": "D:\\Bengaluru_Urban_Expansion\\03_Processed_Data\\2020\\Bengaluru_2020_Multiband.vrt",
+    "NDVI": "D:\\Bengaluru_Urban_Expansion\\04_Indices\\NDVI\\NDVI_2020.tif",
+    "NDWI": "D:\\Bengaluru_Urban_Expansion\\04_Indices\\NDWI\\NDWI_2020.tif",
+    "NDBI": "D:\\Bengaluru_Urban_Expansion\\04_Indices\\NDBI\\NDBI_2020.tif",
+    "reference_dataset": null
+  },
+  "2025": {
+    "multiband": null,
+    "NDVI": null,
+    "NDWI": null,
+    "NDBI": null,
+    "reference_dataset": null
+  }
+}

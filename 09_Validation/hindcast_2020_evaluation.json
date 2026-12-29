@@ -1,0 +1,14 @@
+{
+  "hindcast_period": "2015->2020",
+  "overall_accuracy": 0.606,
+  "macro_f1": 0.5847,
+  "builtup_iou": 0.4175,
+  "actual_2020_builtup_km2": 206.307,
+  "hindcast_2020_builtup_km2": 163.145,
+  "builtup_area_error_pct": -20.92,
+  "overall_fom": 0.0765,
+  "builtup_expansion_fom": 0.1272,
+  "hits_px": 25810,
+  "misses_px": 252444,
+  "false_alarms_px": 45615
+}

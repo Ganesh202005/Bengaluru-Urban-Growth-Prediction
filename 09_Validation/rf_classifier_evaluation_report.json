@@ -1,0 +1,412 @@
+{
+  "overall": {
+    "overall_accuracy": 1.0,
+    "kappa": 1.0,
+    "macro_precision": 1.0,
+    "macro_recall": 1.0,
+    "macro_f1": 1.0,
+    "mean_iou": 1.0,
+    "confusion_matrix": [
+      [
+        546,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        535,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        286,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        549,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        558
+      ]
+    ],
+    "per_class": [
+      {
+        "Class_ID": 1,
+        "Class_Name": "Built-up",
+        "Support": 546,
+        "Precision": 1.0,
+        "Recall": 1.0,
+        "F1_Score": 1.0,
+        "IoU": 1.0,
+        "Commission_Error": 0.0,
+        "Omission_Error": 0.0
+      },
+      {
+        "Class_ID": 2,
+        "Class_Name": "Vegetation",
+        "Support": 535,
+        "Precision": 1.0,
+        "Recall": 1.0,
+        "F1_Score": 1.0,
+        "IoU": 1.0,
+        "Commission_Error": 0.0,
+        "Omission_Error": 0.0
+      },
+      {
+        "Class_ID": 3,
+        "Class_Name": "Water",
+        "Support": 286,
+        "Precision": 1.0,
+        "Recall": 1.0,
+        "F1_Score": 1.0,
+        "IoU": 1.0,
+        "Commission_Error": 0.0,
+        "Omission_Error": 0.0
+      },
+      {
+        "Class_ID": 4,
+        "Class_Name": "Agricultural land",
+        "Support": 549,
+        "Precision": 1.0,
+        "Recall": 1.0,
+        "F1_Score": 1.0,
+        "IoU": 1.0,
+        "Commission_Error": 0.0,
+        "Omission_Error": 0.0
+      },
+      {
+        "Class_ID": 5,
+        "Class_Name": "Barren land",
+        "Support": 558,
+        "Precision": 1.0,
+        "Recall": 1.0,
+        "F1_Score": 1.0,
+        "IoU": 1.0,
+        "Commission_Error": 0.0,
+        "Omission_Error": 0.0
+      }
+    ]
+  },
+  "by_year": {
+    "2010": {
+      "overall_accuracy": 1.0,
+      "kappa": 1.0,
+      "macro_precision": 1.0,
+      "macro_recall": 1.0,
+      "macro_f1": 1.0,
+      "mean_iou": 1.0,
+      "confusion_matrix": [
+        [
+          168,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          189,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          35,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          192,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          197
+        ]
+      ],
+      "per_class": [
+        {
+          "Class_ID": 1,
+          "Class_Name": "Built-up",
+          "Support": 168,
+          "Precision": 1.0,
+          "Recall": 1.0,
+          "F1_Score": 1.0,
+          "IoU": 1.0,
+          "Commission_Error": 0.0,
+          "Omission_Error": 0.0
+        },
+        {
+          "Class_ID": 2,
+          "Class_Name": "Vegetation",
+          "Support": 189,
+          "Precision": 1.0,
+          "Recall": 1.0,
+          "F1_Score": 1.0,
+          "IoU": 1.0,
+          "Commission_Error": 0.0,
+          "Omission_Error": 0.0
+        },
+        {
+          "Class_ID": 3,
+          "Class_Name": "Water",
+          "Support": 35,
+          "Precision": 1.0,
+          "Recall": 1.0,
+          "F1_Score": 1.0,
+          "IoU": 1.0,
+          "Commission_Error": 0.0,
+          "Omission_Error": 0.0
+        },
+        {
+          "Class_ID": 4,
+          "Class_Name": "Agricultural land",
+          "Support": 192,
+          "Precision": 1.0,
+          "Recall": 1.0,
+          "F1_Score": 1.0,
+          "IoU": 1.0,
+          "Commission_Error": 0.0,
+          "Omission_Error": 0.0
+        },
+        {
+          "Class_ID": 5,
+          "Class_Name": "Barren land",
+          "Support": 197,
+          "Precision": 1.0,
+          "Recall": 1.0,
+          "F1_Score": 1.0,
+          "IoU": 1.0,
+          "Commission_Error": 0.0,
+          "Omission_Error": 0.0
+        }
+      ]
+    },
+    "2015": {
+      "overall_accuracy": 1.0,
+      "kappa": 1.0,
+      "macro_precision": 1.0,
+      "macro_recall": 1.0,
+      "macro_f1": 1.0,
+      "mean_iou": 1.0,
+      "confusion_matrix": [
+        [
+          201,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          168,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          98,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          180,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          178
+        ]
+      ],
+      "per_class": [
+        {
+          "Class_ID": 1,
+          "Class_Name": "Built-up",
+          "Support": 201,
+          "Precision": 1.0,
+          "Recall": 1.0,
+          "F1_Score": 1.0,
+          "IoU": 1.0,
+          "Commission_Error": 0.0,
+          "Omission_Error": 0.0
+        },
+        {
+          "Class_ID": 2,
+          "Class_Name": "Vegetation",
+          "Support": 168,
+          "Precision": 1.0,
+          "Recall": 1.0,
+          "F1_Score": 1.0,
+          "IoU": 1.0,
+          "Commission_Error": 0.0,
+          "Omission_Error": 0.0
+        },
+        {
+          "Class_ID": 3,
+          "Class_Name": "Water",
+          "Support": 98,
+          "Precision": 1.0,
+          "Recall": 1.0,
+          "F1_Score": 1.0,
+          "IoU": 1.0,
+          "Commission_Error": 0.0,
+          "Omission_Error": 0.0
+        },
+        {
+          "Class_ID": 4,
+          "Class_Name": "Agricultural land",
+          "Support": 180,
+          "Precision": 1.0,
+          "Recall": 1.0,
+          "F1_Score": 1.0,
+          "IoU": 1.0,
+          "Commission_Error": 0.0,
+          "Omission_Error": 0.0
+        },
+        {
+          "Class_ID": 5,
+          "Class_Name": "Barren land",
+          "Support": 178,
+          "Precision": 1.0,
+          "Recall": 1.0,
+          "F1_Score": 1.0,
+          "IoU": 1.0,
+          "Commission_Error": 0.0,
+          "Omission_Error": 0.0
+        }
+      ]
+    },
+    "2020": {
+      "overall_accuracy": 1.0,
+      "kappa": 1.0,
+      "macro_precision": 1.0,
+      "macro_recall": 1.0,
+      "macro_f1": 1.0,
+      "mean_iou": 1.0,
+      "confusion_matrix": [
+        [
+          177,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          178,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          153,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          177,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          183
+        ]
+      ],
+      "per_class": [
+        {
+          "Class_ID": 1,
+          "Class_Name": "Built-up",
+          "Support": 177,
+          "Precision": 1.0,
+          "Recall": 1.0,
+          "F1_Score": 1.0,
+          "IoU": 1.0,
+          "Commission_Error": 0.0,
+          "Omission_Error": 0.0
+        },
+        {
+          "Class_ID": 2,
+          "Class_Name": "Vegetation",
+          "Support": 178,
+          "Precision": 1.0,
+          "Recall": 1.0,
+          "F1_Score": 1.0,
+          "IoU": 1.0,
+          "Commission_Error": 0.0,
+          "Omission_Error": 0.0
+        },
+        {
+          "Class_ID": 3,
+          "Class_Name": "Water",
+          "Support": 153,
+          "Precision": 1.0,
+          "Recall": 1.0,
+          "F1_Score": 1.0,
+          "IoU": 1.0,
+          "Commission_Error": 0.0,
+          "Omission_Error": 0.0
+        },
+        {
+          "Class_ID": 4,
+          "Class_Name": "Agricultural land",
+          "Support": 177,
+          "Precision": 1.0,
+          "Recall": 1.0,
+          "F1_Score": 1.0,
+          "IoU": 1.0,
+          "Commission_Error": 0.0,
+          "Omission_Error": 0.0
+        },
+        {
+          "Class_ID": 5,
+          "Class_Name": "Barren land",
+          "Support": 183,
+          "Precision": 1.0,
+          "Recall": 1.0,
+          "F1_Score": 1.0,
+          "IoU": 1.0,
+          "Commission_Error": 0.0,
+          "Omission_Error": 0.0
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,6 @@
+Class_ID,Class_Name,Pixels_2020,Pixels_2025,Area_2020_km2,Predicted_2025_km2,Predicted_Change_km2,Predicted_Share_pct
+1,Built-up,229230,381235,206.307,343.111,136.804,48.22
+2,Vegetation,105851,84494,95.266,76.045,-19.221,10.69
+3,Water,115111,125181,103.6,112.663,9.063,15.83
+4,Agricultural land,340443,199725,306.399,179.752,-126.646,25.26
+5,Barren land,0,0,0,0,0,0

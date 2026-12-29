@@ -1,0 +1,4 @@
+Period,Years,Builtup_Start_km2,Builtup_End_km2,Net_Builtup_Change_km2,Gross_New_Builtup_km2,Annual_Expansion_km2_yr,Annual_Growth_Rate_pct,Vegetation_Start_km2,Vegetation_End_km2,Net_Vegetation_Change_km2,Veg_to_Builtup_km2,Agri_to_Builtup_km2,Barren_to_Builtup_km2,Water_to_Builtup_km2
+2010-2015,5,113.894,97.618,-16.276,39.096,-3.255,-3.037,74.385,106.788,32.403,3.27,26.174,0.0,9.652
+2015-2020,5,97.618,162.0,64.382,89.8,12.876,10.662,106.788,72.937,-33.851,6.449,53.028,0.0,30.323
+2010-2020,10,113.894,162.0,48.106,89.68,4.811,3.586,74.385,72.937,-1.448,6.282,61.144,0.0,22.253

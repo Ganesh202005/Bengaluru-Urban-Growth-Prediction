@@ -1,0 +1,6 @@
+,Predicted_Built-up,Predicted_Vegetation,Predicted_Water,Predicted_Agricultural land,Predicted_Barren land
+Actual_Built-up,167200,3811,20885,13434,0
+Actual_Vegetation,5428,53087,2949,30882,0
+Actual_Water,57800,2480,63921,7916,0
+Actual_Agricultural land,150803,25115,37421,147492,0
+Actual_Barren land,0,0,0,0,0
